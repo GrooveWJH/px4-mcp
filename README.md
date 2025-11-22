@@ -42,6 +42,7 @@ PX4-MCP bridges the gap between AI language models and autonomous flight systems
 ## Supported Operations
 
 ### Flight Control
+
 - Takeoff and landing sequences
 - Waypoint navigation
 - Orbit and loiter patterns
@@ -49,6 +50,7 @@ PX4-MCP bridges the gap between AI language models and autonomous flight systems
 - Emergency stop and failsafe activation
 
 ### Mission Planning
+
 - Dynamic waypoint generation
 - Area mapping and coverage patterns
 - Search and rescue operations
@@ -56,6 +58,7 @@ PX4-MCP bridges the gap between AI language models and autonomous flight systems
 - Delivery and transport tasks
 
 ### Data Collection
+
 - Real-time telemetry streaming
 - Sensor data logging
 - Image and video capture
@@ -92,17 +95,20 @@ source install/setup.bash
 ## Quick Start
 
 ### 1. Start PX4 SITL (Software-in-the-Loop)
+
 ```bash
 cd ~/PX4-Autopilot
 make px4_sitl gazebo-classic
 ```
 
 ### 2. Launch the MCP Server
+
 ```bash
 python src/px4_mcp_server.py --config config/default.yaml
 ```
 
 ### 3. Connect Your LLM Client
+
 ```python
 from mcp import Client
 
@@ -160,6 +166,7 @@ mcp:
 ## Example Use Cases
 
 ### Autonomous Inspection
+
 ```python
 mission = {
     "type": "inspection",
@@ -174,6 +181,7 @@ mission = {
 ```
 
 ### Search and Rescue
+
 ```python
 mission = {
     "type": "search_pattern",
@@ -189,6 +197,7 @@ mission = {
 We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
 ### Development Setup
+
 ```bash
 # Install development dependencies
 pip install -r requirements-dev.txt
@@ -221,12 +230,12 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Roadmap
 
-- [ ] Advanced computer vision integration
-- [ ] Multi-drone swarm coordination
-- [ ] Integration with cloud-based LLMs
-- [ ] Real-time path planning optimization
-- [ ] Integration with AirMap/UTM systems
-- [ ] Support for additional autopilot systems
+- [ ]  Advanced computer vision integration
+- [ ]  Multi-drone swarm coordination
+- [ ]  Integration with cloud-based LLMs
+- [ ]  Real-time path planning optimization
+- [ ]  Integration with AirMap/UTM systems
+- [ ]  Support for additional autopilot systems
 
 ---
 
